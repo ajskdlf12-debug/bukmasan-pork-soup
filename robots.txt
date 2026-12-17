@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ajskdlf12-debug.github.io/bukmasan-pork-soup/sitemap.xml
